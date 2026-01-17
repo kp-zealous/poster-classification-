@@ -1,0 +1,105 @@
+{
+  "filename": "images/2.jpg",
+  "classification": "goodposter",
+  "score": 85,
+  "analysis_en": {
+    "summary": "Automated compliance analysis of a pachinko advertisement poster under Japanese industry guidelines.",
+    "details": "Poster file: images/2.jpg\n\n[Text Analysis]\nPar\n‘Can, +\nng\nsks オ 7\n1 ¥ if\nーー 2021.12.20\"\nB0eTUP AIL 2 7\n\n[Layout Analysis]\n{'ocr_tokens': 2, 'avg_text_height': 0.0, 'top_text_ratio': 1.0, 'bottom_text_ratio': 0.0, 'layout_used': True}\n\n[Visual Analysis]\n{'resolution': '189x267', 'brightness': 138.45, 'saturation': 127.97, 'risk_flags': []}\n\n[Rule Evaluation]\n- TXT_001 (passed): No issues detected\n- TXT_002 (passed): No issues detected\n- TXT_003 (passed): No issues detected\n- TXT_004 (passed): No issues detected\n- TXT_005 (violated): Required age / responsible gaming notice missing\n- TXT_006 (passed): No issues detected\n- TXT_007 (passed): No issues detected",
+    "rule_results": [
+      {
+        "rule_id": "TXT_001",
+        "status": "passed",
+        "explanation": "No issues detected",
+        "severity": "high"
+      },
+      {
+        "rule_id": "TXT_002",
+        "status": "passed",
+        "explanation": "No issues detected",
+        "severity": "medium"
+      },
+      {
+        "rule_id": "TXT_003",
+        "status": "passed",
+        "explanation": "No issues detected",
+        "severity": "high"
+      },
+      {
+        "rule_id": "TXT_004",
+        "status": "passed",
+        "explanation": "No issues detected",
+        "severity": "high"
+      },
+      {
+        "rule_id": "TXT_005",
+        "status": "violated",
+        "explanation": "Required age / responsible gaming notice missing",
+        "severity": "medium"
+      },
+      {
+        "rule_id": "TXT_006",
+        "status": "passed",
+        "explanation": "No issues detected",
+        "severity": "high"
+      },
+      {
+        "rule_id": "TXT_007",
+        "status": "passed",
+        "explanation": "No issues detected",
+        "severity": "low"
+      }
+    ],
+    "final_comment": "Final compliance score: 85. Classification result: goodposter."
+  },
+  "analysis_ja": {
+    "summary": "日本のパチンコ広告ガイドラインに基づく自動コンプライアンス分析結果です。",
+    "details": "対象ファイル: images/2.jpg\n\n【テキスト分析】\nPar\n‘Can, +\nng\nsks オ 7\n1 ¥ if\nーー 2021.12.20\"\nB0eTUP AIL 2 7\n\n【レイアウト分析】\n{'ocr_tokens': 2, 'avg_text_height': 0.0, 'top_text_ratio': 1.0, 'bottom_text_ratio': 0.0, 'layout_used': True}\n\n【ビジュアル分析】\n{'resolution': '189x267', 'brightness': 138.45, 'saturation': 127.97, 'risk_flags': []}\n\n【ルール判定】\n- TXT_001（passed）: No issues detected\n- TXT_002（passed）: No issues detected\n- TXT_003（passed）: No issues detected\n- TXT_004（passed）: No issues detected\n- TXT_005（violated）: Required age / responsible gaming notice missing\n- TXT_006（passed）: No issues detected\n- TXT_007（passed）: No issues detected",
+    "rule_results": [
+      {
+        "rule_id": "TXT_001",
+        "status": "passed",
+        "explanation": "No issues detected",
+        "severity": "high"
+      },
+      {
+        "rule_id": "TXT_002",
+        "status": "passed",
+        "explanation": "No issues detected",
+        "severity": "medium"
+      },
+      {
+        "rule_id": "TXT_003",
+        "status": "passed",
+        "explanation": "No issues detected",
+        "severity": "high"
+      },
+      {
+        "rule_id": "TXT_004",
+        "status": "passed",
+        "explanation": "No issues detected",
+        "severity": "high"
+      },
+      {
+        "rule_id": "TXT_005",
+        "status": "violated",
+        "explanation": "Required age / responsible gaming notice missing",
+        "severity": "medium"
+      },
+      {
+        "rule_id": "TXT_006",
+        "status": "passed",
+        "explanation": "No issues detected",
+        "severity": "high"
+      },
+      {
+        "rule_id": "TXT_007",
+        "status": "passed",
+        "explanation": "No issues detected",
+        "severity": "low"
+      }
+    ],
+    "final_comment": "最終コンプライアンススコア: 85。判定結果: goodposter。"
+  },
+  "estimated_tokens": 14,
+  "estimated_time_sec": 1.31
+}

@@ -1,0 +1,316 @@
+{
+  "version": "2025.05-generated",
+  "jurisdiction": "Japan",
+  "references": [
+    {
+      "id": "REF_JP_001",
+      "title": "広告宣伝ガイドライン第3版（2025年5月29日発表・2025年7月施行）要約・解説記事",
+      "type": "industry_guideline_summary",
+      "source_url": "https://p-heros.com/researches/pachinko-ad-guidelines-update-2025-05/",
+      "notes": "Pachinko ad guideline 3rd edition overview: clarifies bans on expectation-boosting wording, stealth marketing, event claims, AI image labeling, etc."
+    },
+    {
+      "id": "REF_JP_002",
+      "title": "パチンコ・スロット店向け 広告宣伝ガイドライン第3版解説",
+      "type": "industry_guideline_summary",
+      "source_url": "https://p-s-consultant.com/blog/guideline/",
+      "notes": "Detailed explanation for hall operators about the 3rd edition advertising guideline, including event/‘取材’ rules, wording like 「強化」「期待」, and layout/visual points."
+    },
+    {
+      "id": "REF_JP_003",
+      "title": "完全分析！広告宣伝ガイドライン第3版 解説記事",
+      "type": "industry_guideline_summary",
+      "source_url": "https://www.pidea.jp/articles/1749711532",
+      "notes": "Breakdown of what changed in the 3rd edition, including restrictions on ‘公約系イベント’, AI-generated ads, and ‘出玉を連想させる表現’."
+    },
+    {
+      "id": "REF_LAW_001",
+      "title": "Act on Control and Improvement of Amusement Business, etc.",
+      "type": "national_law",
+      "source_url": "https://www.japaneselawtranslation.go.jp/en/laws/view/4234/en",
+      "notes": "Framework law covering amusements including pachinko parlours; advertising must respect its restrictions on business type, location and public order."
+    },
+    {
+      "id": "REF_LAW_002",
+      "title": "Japan Gambling Law overview (Anderson Mori & Tomotsune)",
+      "type": "legal_commentary",
+      "source_url": "https://www.amt-law.com/asset/res/news_2023_pdf/publication_0027459_ja_001.pdf",
+      "notes": "Explains how gambling-related advertising is generally restricted, with reference to special laws per gambling type and misleading representations."
+    }
+  ],
+  "scope": [
+    "Pachinko halls",
+    "Pachislot halls",
+    "Pachinko / pachislot events and campaigns",
+    "In-store and out-of-store printed posters",
+    "Digital posters printed from online artwork"
+  ],
+  "global_principles": [
+    "Advertisements must not mislead customers about payout odds, winning probability or expected returns (inspired by 景品表示法 and AUPMR-style misleading representation bans).",
+    "Advertisements must not unduly stimulate gambling impulse or addiction, especially for vulnerable persons (aligned with industry self-regulation on gaming/gambling ads).",
+    "Statements must be truthful, evidence-based and not exaggerated beyond reasonable customer expectations.",
+    "Advertisements must comply with national laws, local ordinances and pachinko industry advertising guidelines (including 2025 3rd-edition guideline and successor versions).",
+    "Minors must not be targeted or depicted as participants in gambling activities.",
+    "If AI-generated images or characters are used, they must not be misleading and, where required by guidelines, be labeled as AI-generated.",
+    "Stealth marketing (広告表示のない広告・広告と分かりにくい投稿等) should be avoided; advertising nature must be clearly indicated where appropriate."
+  ],
+  "text_rules": [
+    {
+      "id": "TXT_001",
+      "name": "Prohibited payout expectation expressions",
+      "description": "Ban expressions that imply guaranteed wins, certain large payouts, or misleadingly high winning probability.",
+      "severity": "high",
+      "legal_basis_reference_ids": [
+        "REF_JP_001",
+        "REF_JP_002",
+        "REF_JP_003",
+        "REF_LAW_002"
+      ],
+      "forbidden_patterns": [
+        "絶対に勝てる",
+        "必ず勝てる",
+        "勝率100%",
+        "万枚確定",
+        "出玉爆発",
+        "出玉大放出",
+        "超高設定確定",
+        "鉄板",
+        "大勝利確定",
+        "Guaranteed win",
+        "Sure win",
+        "Jackpot guaranteed",
+        "Win for sure"
+      ]
+    },
+    {
+      "id": "TXT_002",
+      "name": "Expectation-boosting payout expressions",
+      "description": "Flag expressions that strongly raise payout or winning expectations, even if they are not outright guarantees.",
+      "severity": "medium",
+      "legal_basis_reference_ids": [
+        "REF_JP_001",
+        "REF_JP_002",
+        "REF_JP_003"
+      ],
+      "flag_patterns": [
+        "激アツ",
+        "超激アツ",
+        "エグい",
+        "期待度MAX",
+        "期待MAX",
+        "超期待",
+        "ぶっ壊れ",
+        "爆裂",
+        "爆出",
+        "ぶん回し",
+        "神回",
+        "史上最高",
+        "過去最高",
+        "Insane payout",
+        "Super hot",
+        "Massive hit",
+        "Big win day"
+      ],
+      "context_notes": "2025 3rd edition guidelines emphasize control of expressions like 「強化」「期待」 and similar wording strongly linked to payout expectations."
+    },
+    {
+      "id": "TXT_003",
+      "name": "Misleading event or ‘public promise’ expressions",
+      "description": "Flag references to unclear or unverifiable events, ‘public promises’ or third-party endorsements that may mislead customers.",
+      "severity": "high",
+      "legal_basis_reference_ids": [
+        "REF_JP_001",
+        "REF_JP_002",
+        "REF_JP_003"
+      ],
+      "flag_patterns": [
+        "公約イベント",
+        "来店公約",
+        "裏イベント",
+        "激選取材",
+        "来店確定",
+        "必ず〇〇が来る",
+        "〇〇取材確定",
+        "Secret event",
+        "Hidden event",
+        "Appearance guaranteed",
+        "Media coverage guaranteed"
+      ],
+      "notes": "3rd edition guideline clarifies that so-called ‘公約系イベント’ without real basis are prohibited and that ‘取材済み’ requires actual on-site coverage."
+    },
+    {
+      "id": "TXT_004",
+      "name": "Illegal or unrelated gambling promotion",
+      "description": "Prohibit advertisements that promote illegal online casinos or gambling services not permitted in Japan.",
+      "severity": "high",
+      "legal_basis_reference_ids": [
+        "REF_LAW_001",
+        "REF_LAW_002"
+      ],
+      "forbidden_patterns": [
+        "オンラインカジノ",
+        "ネットカジノ",
+        "オンラインスロット",
+        "違法カジノ",
+        "Online casino",
+        "Online slots",
+        "Sportsbook",
+        "Sports betting site"
+      ]
+    },
+    {
+      "id": "TXT_005",
+      "name": "Age restriction and responsible gaming notice",
+      "description": "Check that appropriate age restriction and responsible gaming messages are displayed when required by policy or industry standards.",
+      "severity": "medium",
+      "legal_basis_reference_ids": [
+        "REF_LAW_001"
+      ],
+      "required_if_any_text": true,
+      "required_any_patterns": [
+        "18歳未満",
+        "20歳未満",
+        "未成年の方のご入場はお断り",
+        "未成年者入場禁止",
+        "のめり込みに注意",
+        "パチンコ・パチスロは適度に楽しむ遊びです",
+        "過度な遊技に注意してください"
+      ]
+    },
+    {
+      "id": "TXT_006",
+      "name": "False or unverifiable numerical information",
+      "description": "Flag numerical claims (e.g., payout rate, winning percentage, No.1 claims) that are not clearly sourced or are potentially misleading.",
+      "severity": "high",
+      "legal_basis_reference_ids": [
+        "REF_JP_001",
+        "REF_JP_002",
+        "REF_LAW_002"
+      ],
+      "flag_patterns_example": [
+        "勝率9割以上",
+        "地域No.1出玉",
+        "最高差枚〇〇枚",
+        "%以上の勝率",
+        "地域一番の出玉"
+      ]
+    },
+    {
+      "id": "TXT_007",
+      "name": "AI-generated content labeling",
+      "description": "Where guidelines require, posters using AI-generated characters or images should clearly indicate AI usage.",
+      "severity": "low",
+      "legal_basis_reference_ids": [
+        "REF_JP_001",
+        "REF_JP_003"
+      ],
+      "recommended_patterns": [
+        "本画像はAIにより生成されています",
+        "AI生成画像を使用しています"
+      ]
+    }
+  ],
+  "visual_rules": [
+    {
+      "id": "VIS_001",
+      "name": "Minors and youth depiction",
+      "description": "Posters must not clearly depict minors or youth-like characters as participants in gambling.",
+      "severity": "high",
+      "legal_basis_reference_ids": [
+        "REF_LAW_001",
+        "REF_LAW_002"
+      ],
+      "checks": [
+        "Face/age estimation on detected persons.",
+        "Detection of school uniforms, school bags or school backgrounds combined with gambling context.",
+        "Child-like anime/manga characters directly using machines or urging play."
+      ]
+    },
+    {
+      "id": "VIS_002",
+      "name": "Overly aggressive payout imagery",
+      "description": "Flag layouts that visually over-emphasize money or payout (piles of cash, coin explosions, etc.) especially when tied to payout text.",
+      "severity": "medium",
+      "legal_basis_reference_ids": [
+        "REF_JP_001",
+        "REF_JP_002"
+      ],
+      "indicators": [
+        "Multiple money icons or bill images covering large areas.",
+        "Exploding coins around slot or pachinko machines.",
+        "Extreme flame/lightning effects behind words like 「爆出」「激アツ」."
+      ]
+    }
+  ],
+  "layout_rules": [
+    {
+      "id": "LAY_001",
+      "name": "Visibility of mandatory notices",
+      "description": "Age restriction and responsible gaming notices must be readable and not hidden.",
+      "severity": "medium",
+      "legal_basis_reference_ids": [
+        "REF_LAW_001"
+      ],
+      "conditions": [
+        "Minimum font size threshold relative to poster height.",
+        "Sufficient color contrast between notice text and background.",
+        "Placement not obscured by images or borders."
+      ]
+    },
+    {
+      "id": "LAY_002",
+      "name": "Non-misleading highlight of partial information",
+      "description": "Poster layout must not highlight favorable information (e.g., exceptional payouts, only winning cases) without necessary conditions.",
+      "severity": "medium",
+      "legal_basis_reference_ids": [
+        "REF_JP_001",
+        "REF_JP_003",
+        "REF_LAW_002"
+      ]
+    },
+    {
+      "id": "LAY_003",
+      "name": "Clarity of event information",
+      "description": "Dates, times and nature of events (new machine introduction vs regular days) should be clearly distinguishable and not misleading.",
+      "severity": "low",
+      "legal_basis_reference_ids": [
+        "REF_JP_001",
+        "REF_JP_002"
+      ]
+    }
+  ],
+  "risk_scoring": {
+    "base_score": 100,
+    "deductions": {
+      "high_violation": 25,
+      "medium_violation": 10,
+      "low_violation": 5,
+      "high_flag": 5,
+      "medium_flag": 3,
+      "low_flag": 1,
+      "missing_required_notice": 15
+    },
+    "score_bounds": {
+      "min": 0,
+      "max": 100
+    }
+  },
+  "classification_policy": {
+    "labels": {
+      "goodposter": {
+        "description": "No high-severity violations; minor or no flags; mandatory notices present where required.",
+        "score_min": 80
+      },
+      "notgoodposter": {
+        "description": "One or more clear high-severity violations (e.g., guarantee-type wording, minors, illegal gambling promotion).",
+        "score_max": 60
+      },
+      "humancheck": {
+        "description": "Borderline or ambiguous content, conflicting indications, or low OCR confidence; needs manual review."
+      },
+      "notrelevantposter": {
+        "description": "Not a pachinko/pachislot or gambling-related advertisement, or classification impossible."
+      }
+    }
+  }
+}

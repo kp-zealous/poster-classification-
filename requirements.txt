@@ -1,0 +1,11 @@
+pytesseract
+Pillow
+opencv-python
+torch
+transformers
+numpy
+reportlab
+langdetect
+tqdm
+pypdf
+
